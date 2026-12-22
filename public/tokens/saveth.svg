@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 34 34">
-  <path fill="#000" d="M17 32c8.313 0 15-6.687 15-15S25.313 2 17 2 2 8.687 2 17s6.687 15 15 15"/>
-  <path fill="#3A14A3" d="M32.003 17.002c0 8.285-6.716 15.001-15.001 15.001S2 25.287 2 17.002 8.716 2 17.002 2c8.285 0 15.001 6.716 15.001 15.002"/>
-  <path fill="#fff" d="m23.126 18.335-6.124 8.667-.002-.003-6.123-8.664 6.124 3.618z"/>
-  <path fill="#fff" d="m17.002 7.002 6.125 10.19-6.126 3.62L17 20.81l-6.123-3.618L17 7.004z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256"><circle cx="50" cy="50" r="50" fill="#fff"/><mask id="split"><rect width="100" height="100" fill="#fff"/><rect x="-1" y="47.5" width="16" height="5" fill="#000"/><rect x="85" y="47.5" width="16" height="5" fill="#000"/></mask><g mask="url(#split)"><path d="M50 0L100 50L50 100L0 50ZM50 2.828L97.172 50L50 97.172L2.828 50Z" fill="#627EEA" fill-rule="evenodd"/></g><rect x="2.5" y="45.5" width="12.5" height="2" fill="#627EEA"/><rect x="85" y="52.5" width="12.5" height="2" fill="#627EEA"/><g mask="url(#split)"><circle cx="50" cy="50" r="48" fill="none" stroke="#627EEA" stroke-width="4"/></g><g transform="translate(50 50) scale(2.7365) translate(-17.002 -17.002)" fill="#000"><path d="M23.126 18.3345L17.002 27.0017L17 26.9989L10.877 18.3345L17.001 21.9533L23.126 18.3345Z"/><path d="M17.002 7.00171L23.127 17.1924L17.001 20.8112L17 20.8103L10.877 17.1924L17 7.00357L17.002 7.00171Z"/></g></svg>
